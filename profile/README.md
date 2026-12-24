@@ -29,7 +29,7 @@ To add another AeroDesk companion/module repo later:
 1. Duplicate profile/assets/projects/aerodesk-packs.svg (e.g., aerodesk-modulename.svg),
    and update the title, overview text, and license pill.
 2. In the previous module SVG above it, extend the vertical connector line to the bottom
-   of its viewBox (x="28" y1="0" y2="86") so the animated L-connector continues seamlessly.
+   of its viewBox (x="26" y1="0" y2="106") so the animated L-connector continues seamlessly.
 3. Add the linked <img> line directly below AeroDesk-Packs inside the <p align="left"> block
    (keep zero blank lines between stacked cards):
    <a href="https://github.com/Always-Possible/AeroDesk-ModuleName"><img src="./assets/projects/aerodesk-modulename.svg" width="100%" alt="AeroDesk-ModuleName — Short 1-line description" /></a>

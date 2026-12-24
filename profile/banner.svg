@@ -1,5 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Always Possible">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" role="img" aria-label="Always Possible">
   <defs>
+    <style>
+      .desktop-only { display: inline; }
+      .mobile-only { display: none; }
+      @media (max-width: 580px) {
+        .desktop-only { display: none; }
+        .mobile-only { display: inline; }
+      }
+    </style>
     <clipPath id="cardClip">
       <rect width="1200" height="340" rx="20" ry="20"/>
     </clipPath>
@@ -135,15 +143,28 @@
     <path d="M26,52 L26,26 L52,26 M1148,26 L1174,26 L1174,52 M26,288 L26,314 L52,314 M1148,314 L1174,314 L1174,288" fill="none" stroke="#7C3AED" stroke-opacity="0.65" stroke-width="1.8" stroke-linecap="round"/>
 
     <!-- Minimal Stealth Beacon Pill -->
-    <rect x="492" y="64" width="216" height="28" rx="14" fill="#120F21" fill-opacity="0.88" stroke="#7C3AED" stroke-opacity="0.50" stroke-width="1"/>
-    <circle cx="514" cy="78" r="3.8" fill="#C4B5FD">
-      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="514" cy="78" r="3.8" fill="none" stroke="#7C3AED" stroke-width="1.4">
-      <animate attributeName="r" values="3.8;10.5" dur="2.4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.85;0" dur="2.4s" repeatCount="indefinite"/>
-    </circle>
-    <text x="610" y="82" text-anchor="middle" fill="#D4D4D8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="3.4">BEYOND LIMITS</text>
+    <g class="desktop-only">
+      <rect x="492" y="64" width="216" height="28" rx="14" fill="#120F21" fill-opacity="0.88" stroke="#7C3AED" stroke-opacity="0.50" stroke-width="1"/>
+      <circle cx="514" cy="78" r="3.8" fill="#C4B5FD">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="514" cy="78" r="3.8" fill="none" stroke="#7C3AED" stroke-width="1.4">
+        <animate attributeName="r" values="3.8;10.5" dur="2.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.85;0" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="610" y="82" text-anchor="middle" fill="#D4D4D8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="3.4">BEYOND LIMITS</text>
+    </g>
+    <g class="mobile-only">
+      <rect x="415" y="48" width="370" height="46" rx="23" fill="#120F21" fill-opacity="0.90" stroke="#7C3AED" stroke-opacity="0.55" stroke-width="1.4"/>
+      <circle cx="448" cy="71" r="6" fill="#C4B5FD">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="448" cy="71" r="6" fill="none" stroke="#7C3AED" stroke-width="2">
+        <animate attributeName="r" values="6;15" dur="2.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.85;0" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="612" y="79" text-anchor="middle" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="4">BEYOND LIMITS</text>
+    </g>
 
     <!-- Primary Brand Wordmark -->
     <text x="600" y="178" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="13">ALWAYS POSSIBLE</text>
@@ -154,7 +175,8 @@
     </rect>
 
     <!-- Mysterious Sub-Tagline (Zero Field Reveal) -->
-    <text x="600" y="242" text-anchor="middle" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" letter-spacing="4.2">THE IMPOSSIBLE IS JUST UNBUILT.</text>
+    <text class="desktop-only" x="600" y="242" text-anchor="middle" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" letter-spacing="4.2">THE IMPOSSIBLE IS JUST UNBUILT.</text>
+    <text class="mobile-only" x="600" y="252" text-anchor="middle" fill="#D4D4D8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="600" letter-spacing="3.2">THE IMPOSSIBLE IS JUST UNBUILT.</text>
   </g>
 
   <!-- Crisp Obsidian Border -->
