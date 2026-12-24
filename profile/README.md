@@ -16,17 +16,22 @@
 
 ---
 
-### Active Projects
-
-| Project | Overview | License | Status |
-| :--- | :--- | :--- | :--- |
-| [**AeroDesk**](https://github.com/Always-Possible/AeroDesk) | Desktop-class multi-window workspace & environment | GPL-3.0-or-later / Commercial | ![AeroDesk Release](https://img.shields.io/github/v/release/Always-Possible/AeroDesk?include_prereleases&style=flat-square&color=7C3AED&label=Release) |
-| ↳ [**AeroDesk-Packs**](https://github.com/Always-Possible/AeroDesk-Packs) | *Module:* Modular runtime & compatibility packs | Dual / Modular | ![Active](https://img.shields.io/badge/Active-2EA44F?style=flat-square) |
-| [**LivingPet**](https://github.com/Always-Possible/LivingPet) | Interactive 120 FPS screen companion with custom rigs & floating widgets | GPL-3.0 | ![Active](https://img.shields.io/badge/Active-2EA44F?style=flat-square) |
+<p align="left">
+  <img src="./assets/projects/header.svg" width="100%" alt="Active Projects" />
+  <a href="https://github.com/Always-Possible/AeroDesk"><img src="./assets/projects/aerodesk.svg" width="100%" alt="AeroDesk — Desktop-class multi-window workspace and environment" /></a>
+  <a href="https://github.com/Always-Possible/AeroDesk-Packs"><img src="./assets/projects/aerodesk-packs.svg" width="100%" alt="AeroDesk-Packs — Modular runtime and compatibility packs" /></a>
+  <a href="https://github.com/Always-Possible/LivingPet"><img src="./assets/projects/livingpet.svg" width="100%" alt="LivingPet — Interactive 120 FPS screen companion with custom rigs and floating widgets" /></a>
+</p>
 
 <!--
-To add another AeroDesk sub-repo later, insert this row right below AeroDesk-Packs:
-| ↳ [**AeroDesk-ModuleName**](https://github.com/Always-Possible/AeroDesk-ModuleName) | *Module:* Short 1-line description | GPL-3.0 | ![Active](https://img.shields.io/badge/Active-2EA44F?style=flat-square) |
+To add another AeroDesk companion/module repo later:
+1. Duplicate profile/assets/projects/aerodesk-packs.svg (e.g., aerodesk-modulename.svg),
+   and update the title, overview text, and license pill.
+2. In the previous module SVG above it, extend the vertical connector line to the bottom
+   of its viewBox (x="28" y1="0" y2="86") so the animated L-connector continues seamlessly.
+3. Add the linked <img> line directly below AeroDesk-Packs inside the <p align="left"> block
+   (keep zero blank lines between stacked cards):
+   <a href="https://github.com/Always-Possible/AeroDesk-ModuleName"><img src="./assets/projects/aerodesk-modulename.svg" width="100%" alt="AeroDesk-ModuleName — Short 1-line description" /></a>
 -->
 
 ---

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 96" width="100%" role="img" aria-label="LivingPet — Interactive 120 FPS screen companion with custom rigs and floating widgets">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#12101B"/>
+      <stop offset="55%" stop-color="#0F0F14"/>
+      <stop offset="100%" stop-color="#0B0B10"/>
+    </linearGradient>
+    <linearGradient id="leftAccent" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="55%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#5B21B6" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="topSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cornerGlow" cx="0%" cy="0%" r="85%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0F0F14" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cardClip">
+      <rect x="0.75" y="10" width="878.5" height="82" rx="12" ry="12"/>
+    </clipPath>
+    <style>
+      .sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      }
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      }
+      .enter {
+        opacity: 0;
+        animation: fadeSlide 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.28s forwards;
+      }
+      .dot-core {
+        animation: dotPulse 2.6s ease-in-out 0.6s infinite;
+      }
+      .dot-ring {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: ringExpand 2.6s ease-out 0.6s infinite;
+      }
+      .sweep {
+        animation: borderSweep 7.6s linear 2.2s infinite;
+      }
+      @keyframes fadeSlide {
+        from { opacity: 0; transform: translateY(7px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes dotPulse {
+        0%, 100% { opacity: 1; }
+        50%      { opacity: 0.45; }
+      }
+      @keyframes ringExpand {
+        0%   { transform: scale(1); opacity: 0.8; }
+        100% { transform: scale(2.4); opacity: 0; }
+      }
+      @keyframes borderSweep {
+        0%   { transform: translateX(-280px); }
+        100% { transform: translateX(920px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .enter, .dot-core, .dot-ring, .sweep {
+          animation: none !important;
+          opacity: 1 !important;
+          transform: none !important;
+        }
+        .dot-ring, .sweep { opacity: 0 !important; }
+      }
+    </style>
+  </defs>
+
+  <g class="enter">
+    <!-- Card surface (subtle top gap built into viewBox: y=10) -->
+    <g clip-path="url(#cardClip)">
+      <rect x="0.75" y="10" width="878.5" height="82" rx="12" ry="12" fill="url(#cardBg)"/>
+      <rect x="0.75" y="10" width="380" height="82" fill="url(#cornerGlow)"/>
+      <rect x="0.75" y="10" width="3" height="82" fill="url(#leftAccent)"/>
+      <rect class="sweep" x="0" y="10" width="240" height="1.8" fill="url(#topSweep)"/>
+    </g>
+
+    <!-- Crisp subtle border -->
+    <rect x="0.75" y="10" width="878.5" height="82" rx="12" ry="12" fill="none" stroke="#1F1A33" stroke-width="1.2"/>
+
+    <!-- Icon tile (companion silhouette) -->
+    <rect x="18" y="32" width="38" height="38" rx="9" fill="#171327" stroke="#2D2352" stroke-width="1"/>
+    <path d="M27.5 47.5 L27.5 41 L32 44.5 Q37 42.5 42 44.5 L46.5 41 L46.5 47.5 Q46.5 58 37 58 Q27.5 58 27.5 47.5 Z" fill="none" stroke="#A78BFA" stroke-width="1.5" stroke-linejoin="round"/>
+    <circle cx="33.5" cy="50.5" r="1.5" fill="#C4B5FD"/>
+    <circle cx="40.5" cy="50.5" r="1.5" fill="#C4B5FD"/>
+    <path d="M35.5 53.6 Q37 55 38.5 53.6" fill="none" stroke="#7C3AED" stroke-width="1.2" stroke-linecap="round"/>
+
+    <!-- Title -->
+    <text x="72" y="45" class="sans" font-size="17" font-weight="700" letter-spacing="0.2" fill="#FFFFFF">LivingPet</text>
+
+    <!-- Overview -->
+    <text x="72" y="67" class="sans" font-size="12.5" fill="#A1A1AA">Interactive 120 FPS screen companion with custom rigs &amp; floating widgets</text>
+
+    <!-- License pill -->
+    <rect x="680" y="38" width="82" height="26" rx="13" fill="#151320" stroke="#262040" stroke-width="1"/>
+    <text x="721" y="55" class="mono" font-size="10.4" font-weight="500" text-anchor="middle" fill="#C4B5FD">GPL-3.0</text>
+
+    <!-- Green pulsing Active pill -->
+    <rect x="772" y="38" width="90" height="26" rx="13" fill="#0F2117" stroke="#2EA44F" stroke-opacity="0.65" stroke-width="1"/>
+    <circle class="dot-ring" cx="790" cy="51" r="3.6" fill="none" stroke="#2EA44F" stroke-width="1.3"/>
+    <circle class="dot-core" cx="790" cy="51" r="3.6" fill="#2EA44F"/>
+    <text x="802" y="55" class="mono" font-size="10.8" font-weight="700" fill="#4ADE80">Active</text>
+  </g>
+</svg>
