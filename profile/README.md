@@ -16,6 +16,7 @@
 
 ---
 
+<a name="active-projects"></a>
 <p align="left">
   <img src="./assets/projects/header.svg" width="100%" alt="Active Projects" />
   <a href="https://github.com/Always-Possible/AeroDesk"><img src="./assets/projects/aerodesk.svg" width="100%" alt="AeroDesk — Desktop-class multi-window workspace and environment" /></a>
