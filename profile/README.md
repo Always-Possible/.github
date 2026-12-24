@@ -16,13 +16,18 @@
 
 ---
 
-## Active Projects
+### Active Projects
 
 | Project | Overview | License | Status |
 | :--- | :--- | :--- | :--- |
-| [**AeroDesk**](https://github.com/Always-Possible/AeroDesk) | Desktop-class multi-window workspace & environment | GPL-3.0-or-later / Commercial | ![v0.1.0-alpha.1](https://img.shields.io/badge/v0.1.0--alpha.1-7C3AED?style=flat-square) |
-| [**AeroDesk-Packs**](https://github.com/Always-Possible/AeroDesk-Packs) | Modular runtime & compatibility packs for AeroDesk | Dual / Modular | ![Active](https://img.shields.io/badge/Active-10B981?style=flat-square) |
-| [**LivingPet**](https://github.com/Always-Possible/LivingPet) | Interactive 120 FPS screen companion with custom rigs & floating widgets | GPL-3.0 | ![Active](https://img.shields.io/badge/Active-10B981?style=flat-square) |
+| [**AeroDesk**](https://github.com/Always-Possible/AeroDesk) | Desktop-class multi-window workspace & environment | GPL-3.0-or-later / Commercial | ![AeroDesk Release](https://img.shields.io/github/v/release/Always-Possible/AeroDesk?include_prereleases&style=flat-square&color=7C3AED&label=Release) |
+| ↳ [**AeroDesk-Packs**](https://github.com/Always-Possible/AeroDesk-Packs) | *Module:* Modular runtime & compatibility packs | Dual / Modular | ![Active](https://img.shields.io/badge/Active-2EA44F?style=flat-square) |
+| [**LivingPet**](https://github.com/Always-Possible/LivingPet) | Interactive 120 FPS screen companion with custom rigs & floating widgets | GPL-3.0 | ![Active](https://img.shields.io/badge/Active-2EA44F?style=flat-square) |
+
+<!--
+To add another AeroDesk sub-repo later, insert this row right below AeroDesk-Packs:
+| ↳ [**AeroDesk-ModuleName**](https://github.com/Always-Possible/AeroDesk-ModuleName) | *Module:* Short 1-line description | GPL-3.0 | ![Active](https://img.shields.io/badge/Active-2EA44F?style=flat-square) |
+-->
 
 ---
 
